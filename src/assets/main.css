@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+  background-color: #f5f7fa;
+}
+
+.el-button--primary {
+  --el-button-bg-color: #FF6B6B;
+  --el-button-border-color: #FF6B6B;
+}
